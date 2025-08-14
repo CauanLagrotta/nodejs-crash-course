@@ -1,0 +1,2 @@
+Hello, I am writing to this file to test how it works
+This is appended text
